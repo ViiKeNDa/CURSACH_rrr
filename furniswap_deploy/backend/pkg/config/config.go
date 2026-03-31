@@ -58,7 +58,7 @@ func Load() {
 	}
 
 	// CORS settings
-	allowedOrigins := []string{"http://178.130.49.128"}
+	allowedOrigins := []string{"http://localhost"}
 	if origins := os.Getenv("ALLOWED_ORIGINS"); origins != "" {
 		allowedOrigins = []string{origins}
 	}
